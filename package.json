@@ -10,7 +10,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/john3794/sport-webshop-api.git"
+        "url": "git+https://github.com/jolysrc/sport-webshop-api.git"
     },
     "dependencies": {
         "cors": "^2.8.5",
